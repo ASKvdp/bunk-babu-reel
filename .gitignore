@@ -1,0 +1,5 @@
+# big video files stay local
+*.mp4
+*.mov
+_build/
+_shot.png
